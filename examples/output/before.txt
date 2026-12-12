@@ -1,0 +1,34 @@
+FAIL icon-button-no-name  Jakob               examples/before/Onboarding.tsx:13  <button> holds only an icon and has no accessible name
+     fix: Give icon-only buttons an accessible name: aria-label, or visually hidden text.
+WARN steps-no-progress    Goal-gradient       examples/before/Onboarding.tsx:8  multi-step state with no progress indicator in this file
+     fix: Show where people are: "Step 2 of 4" or a labelled stepper. Count only real completed work as progress.
+WARN blank-while-loading  Doherty             examples/before/Onboarding.tsx:9  renders nothing while loading
+     fix: Render a skeleton of the coming layout instead of nothing.
+WARN spacing-scale        Aesthetic-usability examples/before/Onboarding.tsx:12  1 spacing value off a 4 px scale, first: p-[13px]
+     fix: Map one-off spacing to the spacing scale (4 or 8 px base).
+WARN no-reduced-motion    Guard rail          examples/before/Onboarding.tsx:12  animation found and no reduced-motion handling anywhere
+     fix: Respect prefers-reduced-motion (Tailwind motion-reduce:, CSS @media, or useReducedMotion).
+WARN tap-target           Fitts               examples/before/Onboarding.tsx:13  <button> about 24 px tall (class h-6): fine for desktop pointers, small for touch
+     fix: Raise the tappable height with padding (44 pt iOS, 48 dp Android, 44 CSS px for primary web controls). Keep the label size.
+WARN long-form            Miller              examples/before/Onboarding.tsx:18  11 fields in one form with no headings or fieldsets
+     fix: Cut or defer fields that are not needed now, and group the rest under headings. Split into steps only along natural groups.
+WARN placeholder-label    Miller              examples/before/Onboarding.tsx:20  <Input placeholder="First name"> and 9 more use placeholder text as the only label
+     fix: Add a visible label; placeholder text disappears as soon as people type.
+WARN equal-primaries      Hick                examples/before/Onboarding.tsx:34  two filled primary buttons close together (lines 34 and 35)
+     fix: Keep one filled primary per region; make the other outline, ghost or text style.
+WARN tap-target           Fitts               examples/before/Onboarding.tsx:34  <Button> about 36 px tall (Button size="sm" in the button component): small for touch; 3 uses in 1 file, first here
+     fix: Raise the tappable height with padding (44 pt iOS, 48 dp Android, 44 CSS px for primary web controls). Keep the label size.
+WARN accent-families      Von Restorff        examples/before/Onboarding.tsx:35  filled buttons use 3 accent colours: primary, emerald, indigo
+     fix: Reserve one accent for interactive primaries; move other colours to tokens for states or decoration.
+WARN side-stripe          Aesthetic-usability examples/before/Onboarding.tsx:41  border-l-4 with border-indigo-500 on <div>
+     fix: Replace the one-side coloured stripe with a full hairline border, a background tint or a label.
+WARN loader-no-status     Doherty             examples/before/Onboarding.tsx:43  loader with no status announcement
+     fix: Announce the wait: role="status" or aria-live on the loader, with text that says what is happening.
+WARN tap-target           Fitts               examples/before/Onboarding.tsx:44  <a> about 32 px tall (class h-8): fine for desktop pointers, small for touch
+     fix: Raise the tappable height with padding (44 pt iOS, 48 dp Android, 44 CSS px for primary web controls). Keep the label size.
+INFO type-scale           Aesthetic-usability examples/before/Onboarding.tsx:19  4 one-off font sizes, first: text-[27px]
+     fix: Map one-off sizes to the type scale tokens.
+INFO bare-ending          Peak-end            examples/before/Onboarding.tsx:50  "Complete" followed only by an OK button
+     fix: End on the outcome: show what the person now has and the next step, not only a confirmation and OK.
+
+2 files read. 1 FAIL, 13 WARN, 2 INFO. These are leads: confirm each on the rendered screen.
