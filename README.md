@@ -62,13 +62,13 @@ The full scanner output is in `examples/output/before.txt`. The full report, wit
 
 | Rule | Law | Catches |
 |---|---|---|
-| `tap-target`, `tap-target-floor`, `checkbox-target` | Fitts | Buttons, links and inputs under the touch size, and anything under the 24 px WCAG floor, from Tailwind classes at phone width, CSS, or your shared shadcn button sizes (reported once per size, not once per button) |
-| `equal-primaries` | Hick | Two filled primary buttons side by side |
+| `tap-target`, `tap-target-floor`, `checkbox-target` | Fitts | Buttons, button-styled links and submit inputs under the touch size, checkboxes and radios under 24 px with no clickable label, and anything under the 24 px WCAG floor, from Tailwind classes at phone width, CSS, or your shared shadcn button sizes (reported once per size, not once per button) |
+| `equal-primaries` | Hick | Two filled primary buttons close together (within 12 lines) |
 | `accent-families` | Von Restorff | Filled buttons in more than one accent colour |
 | `long-form`, `placeholder-label` | Miller | Long ungrouped forms, and placeholder text used as the only label |
 | `blank-while-loading`, `loader-no-status` | Doherty | Blank screens while loading, and spinners with no status text |
 | `steps-no-progress` | Goal-gradient | Multi-step state with no progress indicator |
-| `type-scale`, `spacing-scale`, `side-stripe` | Aesthetic-usability | Too many font sizes, spacing off a 4 px scale, one-side coloured stripes |
+| `type-scale`, `spacing-scale`, `side-stripe` | Aesthetic-usability | More than 8 font sizes and one-off arbitrary sizes, spacing off a 4 px scale, one-side coloured stripes |
 | `bare-ending` | Peak-end | A "Success" or "Complete" message followed only by OK or Close |
 | `icon-button-no-name`, `no-reduced-motion` | Guard rails | Icon-only buttons with no accessible name, and animation with no reduced-motion handling |
 
